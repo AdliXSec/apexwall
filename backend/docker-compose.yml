@@ -1,0 +1,16 @@
+services:
+  apexwall-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: apexwall-backend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8090:8090"
+    environment:
+      APEXWALL_DATA_DIR: /app/data
+      APEXWALL_MC_ITERATIONS: "500"
+      # Ganti ke domain Vercel kamu jika ingin membatasi CORS (pisahkan koma), atau biarkan "*" untuk preview + prod Vercel
+      APEXWALL_CORS_ORIGINS: "*"
+    mem_limit: 320m
+    cpus: "1.0"

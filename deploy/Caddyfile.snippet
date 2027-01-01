@@ -1,0 +1,10 @@
+# Tambahkan blok ini ke Caddyfile VPS kamu (promptwall-backend-caddy-1)
+# VPS hanya menjalankan backend FastAPI ONNX di port 8090; frontend React di-host di Vercel!
+# Ganti api-apexwall.domainkamu.com dengan subdomain API pilihanmu.
+
+api-apexwall.domainkamu.com {
+    encode gzip zstd
+    reverse_proxy host.docker.internal:8090
+    # Jika Caddy memakai network_mode: host, pakai:
+    # reverse_proxy 127.0.0.1:8090
+}
