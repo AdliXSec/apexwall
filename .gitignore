@@ -1,0 +1,24 @@
+# Python / OpenF1 / Backups
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+pipeline/fastf1_cache/
+pipeline/openf1_cache/
+pipeline/outputs/
+backups/
+*.zip
+
+# Node / Web
+web/node_modules/
+web/dist/
+web/.vite/
+*.tsbuildinfo
+*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
